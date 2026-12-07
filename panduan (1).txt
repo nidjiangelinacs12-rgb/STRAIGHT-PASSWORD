@@ -1,0 +1,50 @@
+PASSGUARD — VERSI STREAMLIT
+============================
+
+File yang diperlukan untuk deploy:
+- app.py
+- requirements.txt
+
+CARA DEPLOY KE STREAMLIT COMMUNITY CLOUD
+-----------------------------------------
+1. Buat repository GitHub baru.
+2. Upload app.py dan requirements.txt ke folder utama repository.
+3. Buka https://share.streamlit.io/
+4. Login menggunakan GitHub.
+5. Klik "Create app".
+6. Pilih repository, branch (biasanya main), dan file utama: app.py.
+7. Klik Deploy.
+
+PENTING
+-------
+Versi ini sudah menggunakan Streamlit native dan TIDAK menjalankan
+ThreadingHTTPServer atau membuka port sendiri. Streamlit Cloud yang
+menyediakan web server-nya.
+
+JALANKAN DI KOMPUTER SENDIRI
+----------------------------
+Install dependensi:
+    pip install -r requirements.txt
+
+Jalankan aplikasi:
+    streamlit run app.py
+
+Browser akan membuka aplikasi secara otomatis. Jika tidak, buka URL lokal
+yang ditampilkan di terminal (biasanya http://localhost:8501).
+
+CARA UPDATE DI STREAMLIT CLOUD
+------------------------------
+Ganti app.py lama di GitHub dengan versi baru ini. Pastikan requirements.txt
+juga ada di root repository. Streamlit Cloud akan mendeteksi perubahan dan
+melakukan redeploy.
+
+PRIVASI
+-------
+Pengecekan password dilakukan dengan JavaScript di dalam komponen halaman
+(browser iframe). Nilai password tidak dikirim sebagai input ke Python
+Streamlit dan tidak disimpan oleh aplikasi. Tetap gunakan password contoh
+saat demo/presentasi dan jangan membagikan layar ketika memasukkan password
+asli.
+
+Catatan: skor merupakan indikator edukasi sederhana, bukan audit keamanan
+profesional atau estimasi waktu pembobolan yang akurat.
