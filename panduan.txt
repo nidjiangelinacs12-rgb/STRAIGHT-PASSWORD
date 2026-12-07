@@ -1,0 +1,69 @@
+PASSGUARD — PASSWORD STRENGTH CHECKER
+=====================================
+
+ISI FILE
+--------
+1. app.py       : Program Python untuk menjalankan aplikasi web.
+2. panduan.txt  : Petunjuk penggunaan ini.
+
+KEBUTUHAN
+---------
+- Python 3.8 atau lebih baru.
+- Browser modern (Chrome, Edge, Firefox, Safari).
+- Tidak memerlukan instalasi library tambahan.
+
+CARA MENJALANKAN DI WINDOWS
+---------------------------
+1. Simpan app.py dan panduan.txt dalam satu folder.
+2. Pastikan Python sudah terpasang.
+3. Buka folder tersebut.
+4. Klik address bar File Explorer, ketik cmd, lalu tekan Enter.
+5. Jalankan perintah:
+
+       python app.py
+
+6. Buka browser dan kunjungi:
+
+       http://127.0.0.1:8000
+
+7. Untuk menghentikan aplikasi, kembali ke jendela Command Prompt dan tekan
+   Ctrl+C.
+
+CARA MENJALANKAN DI MAC / LINUX
+-------------------------------
+Buka Terminal pada folder file, lalu jalankan:
+
+       python3 app.py
+
+Kemudian buka http://127.0.0.1:8000 pada browser.
+
+FITUR
+-----
+- Tampilan modern dan responsif untuk PC, tablet, dan handphone.
+- Indikator kekuatan password dan skor 0–100.
+- Pemeriksaan panjang, huruf besar/kecil, angka, simbol, dan pola umum.
+- Tombol tampil/sembunyikan password serta hapus input.
+- Tips untuk membuat password yang lebih aman.
+- Tidak membutuhkan koneksi internet setelah file tersedia.
+
+PRIVASI DAN CATATAN KEAMANAN
+----------------------------
+Pemeriksaan password dilakukan di browser menggunakan JavaScript. Isi
+password tidak dikirim ke server Python dan tidak disimpan oleh aplikasi.
+Untuk menjaga privasi, jangan memasukkan password akun asli saat presentasi,
+merekam layar, atau menggunakan komputer bersama.
+
+Skor ini merupakan indikator edukasi sederhana, bukan audit keamanan
+profesional dan bukan perkiraan waktu pembobolan yang akurat. Gunakan
+password unik untuk setiap akun, pertimbangkan password manager, dan
+aktifkan autentikasi dua faktor (2FA).
+
+TROUBLESHOOTING
+---------------
+- Jika perintah "python" tidak dikenali, coba "py app.py" di Windows atau
+  "python3 app.py" di Mac/Linux.
+- Jika port 8000 sedang digunakan, ubah nilai PORT = 8000 di bagian atas
+  app.py menjadi 8001, lalu buka http://127.0.0.1:8001.
+- Jangan tutup jendela terminal selama aplikasi masih ingin digunakan.
+
+Selamat mencoba!
